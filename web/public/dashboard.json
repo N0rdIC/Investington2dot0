@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:22:30.596191+00:00",
+  "updated_at": "2026-12-11T11:33:54.639238+00:00",
   "model_trained_at": "2026-07-19T22:08:36.807989+00:00",
   "signal_date": "2026-06-30",
   "min_expectancy": 0.005,
@@ -29,44 +29,37 @@
     {
       "ticker": "LRCX",
       "p": 0.464,
-      "p_stop": 0.349,
+      "p_stop": 0.348,
       "sigma_d_pct": 4.15,
-      "E_pct": 0.41
+      "E_pct": 0.416
     },
     {
       "ticker": "XPEV",
-      "p": 0.44,
+      "p": 0.445,
       "p_stop": 0.33,
       "sigma_d_pct": 3.15,
-      "E_pct": 0.391
+      "E_pct": 0.412
     },
     {
       "ticker": "KLAC",
       "p": 0.464,
-      "p_stop": 0.357,
+      "p_stop": 0.351,
       "sigma_d_pct": 4.17,
-      "E_pct": 0.365
+      "E_pct": 0.395
     },
     {
       "ticker": "GOLD",
       "p": 0.422,
       "p_stop": 0.32,
       "sigma_d_pct": 3.76,
-      "E_pct": 0.358
-    },
-    {
-      "ticker": "AMAT",
-      "p": 0.464,
-      "p_stop": 0.361,
-      "sigma_d_pct": 3.91,
-      "E_pct": 0.344
+      "E_pct": 0.36
     },
     {
       "ticker": "SHOP",
       "p": 0.423,
       "p_stop": 0.332,
       "sigma_d_pct": 3.89,
-      "E_pct": 0.299
+      "E_pct": 0.302
     },
     {
       "ticker": "SOFI",
@@ -76,41 +69,48 @@
       "E_pct": 0.299
     },
     {
+      "ticker": "NET",
+      "p": 0.421,
+      "p_stop": 0.33,
+      "sigma_d_pct": 4.67,
+      "E_pct": 0.297
+    },
+    {
       "ticker": "AMD",
       "p": 0.466,
-      "p_stop": 0.378,
+      "p_stop": 0.381,
       "sigma_d_pct": 4.61,
-      "E_pct": 0.266
+      "E_pct": 0.252
     },
     {
       "ticker": "BIDU",
       "p": 0.422,
-      "p_stop": 0.34,
+      "p_stop": 0.341,
       "sigma_d_pct": 3.31,
-      "E_pct": 0.253
+      "E_pct": 0.247
     },
     {
-      "ticker": "AA",
-      "p": 0.45,
-      "p_stop": 0.373,
-      "sigma_d_pct": 3.71,
-      "E_pct": 0.218
+      "ticker": "STX",
+      "p": 0.465,
+      "p_stop": 0.385,
+      "sigma_d_pct": 4.78,
+      "E_pct": 0.227
     }
   ],
   "top_shorts": [
     {
       "ticker": "CHPT",
-      "p": 0.49,
-      "p_stop": 0.441,
+      "p": 0.489,
+      "p_stop": 0.443,
       "sigma_d_pct": 4.77,
-      "E_pct": 0.033
+      "E_pct": 0.019
     },
     {
       "ticker": "TEAM",
       "p": 0.462,
-      "p_stop": 0.43,
+      "p_stop": 0.432,
       "sigma_d_pct": 5.16,
-      "E_pct": -0.062
+      "E_pct": -0.07
     },
     {
       "ticker": "AI",
@@ -145,28 +145,28 @@
       "p": 0.484,
       "p_stop": 0.466,
       "sigma_d_pct": 7.87,
-      "E_pct": -0.116
+      "E_pct": -0.115
     },
     {
       "ticker": "NTLA",
       "p": 0.479,
       "p_stop": 0.465,
       "sigma_d_pct": 5.26,
-      "E_pct": -0.141
+      "E_pct": -0.14
     },
     {
       "ticker": "RGTI",
       "p": 0.478,
       "p_stop": 0.465,
       "sigma_d_pct": 6.43,
-      "E_pct": -0.146
+      "E_pct": -0.148
     },
     {
       "ticker": "QBTS",
-      "p": 0.476,
+      "p": 0.478,
       "p_stop": 0.466,
       "sigma_d_pct": 6.84,
-      "E_pct": -0.159
+      "E_pct": -0.15
     }
   ],
   "gate_long_pct": 0,
