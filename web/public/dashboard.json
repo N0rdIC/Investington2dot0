@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:50:29.781480+00:00",
+  "updated_at": "2026-12-17T02:22:46.474309+00:00",
   "model_trained_at": "2026-07-19T22:08:36.807989+00:00",
   "signal_date": "2026-06-30",
   "min_expectancy": 0.005,
@@ -28,44 +28,44 @@
   "top_longs": [
     {
       "ticker": "XPEV",
-      "p": 0.451,
+      "p": 0.452,
       "p_stop": 0.33,
       "sigma_d_pct": 3.15,
-      "E_pct": 0.441
-    },
-    {
-      "ticker": "LRCX",
-      "p": 0.464,
-      "p_stop": 0.35,
-      "sigma_d_pct": 4.15,
-      "E_pct": 0.403
-    },
-    {
-      "ticker": "KLAC",
-      "p": 0.464,
-      "p_stop": 0.352,
-      "sigma_d_pct": 4.17,
-      "E_pct": 0.394
-    },
-    {
-      "ticker": "GOLD",
-      "p": 0.424,
-      "p_stop": 0.32,
-      "sigma_d_pct": 3.76,
-      "E_pct": 0.37
+      "E_pct": 0.448
     },
     {
       "ticker": "AMAT",
       "p": 0.464,
-      "p_stop": 0.366,
+      "p_stop": 0.349,
       "sigma_d_pct": 3.91,
-      "E_pct": 0.317
+      "E_pct": 0.412
     },
     {
-      "ticker": "SHOP",
-      "p": 0.423,
-      "p_stop": 0.332,
-      "sigma_d_pct": 3.89,
+      "ticker": "LRCX",
+      "p": 0.464,
+      "p_stop": 0.351,
+      "sigma_d_pct": 4.15,
+      "E_pct": 0.401
+    },
+    {
+      "ticker": "KLAC",
+      "p": 0.464,
+      "p_stop": 0.359,
+      "sigma_d_pct": 4.17,
+      "E_pct": 0.355
+    },
+    {
+      "ticker": "GOLD",
+      "p": 0.422,
+      "p_stop": 0.322,
+      "sigma_d_pct": 3.76,
+      "E_pct": 0.348
+    },
+    {
+      "ticker": "NET",
+      "p": 0.421,
+      "p_stop": 0.33,
+      "sigma_d_pct": 4.67,
       "E_pct": 0.3
     },
     {
@@ -73,28 +73,28 @@
       "p": 0.421,
       "p_stop": 0.33,
       "sigma_d_pct": 3.36,
-      "E_pct": 0.299
+      "E_pct": 0.3
     },
     {
-      "ticker": "NET",
-      "p": 0.421,
-      "p_stop": 0.33,
-      "sigma_d_pct": 4.67,
-      "E_pct": 0.298
+      "ticker": "SHOP",
+      "p": 0.428,
+      "p_stop": 0.346,
+      "sigma_d_pct": 3.89,
+      "E_pct": 0.249
     },
     {
       "ticker": "AMD",
-      "p": 0.465,
-      "p_stop": 0.378,
+      "p": 0.469,
+      "p_stop": 0.387,
       "sigma_d_pct": 4.61,
-      "E_pct": 0.264
+      "E_pct": 0.239
     },
     {
-      "ticker": "BIDU",
-      "p": 0.422,
-      "p_stop": 0.341,
-      "sigma_d_pct": 3.31,
-      "E_pct": 0.251
+      "ticker": "STX",
+      "p": 0.465,
+      "p_stop": 0.393,
+      "sigma_d_pct": 4.78,
+      "E_pct": 0.186
     }
   ],
   "top_shorts": [
@@ -107,10 +107,10 @@
     },
     {
       "ticker": "TEAM",
-      "p": 0.463,
-      "p_stop": 0.429,
+      "p": 0.462,
+      "p_stop": 0.43,
       "sigma_d_pct": 5.16,
-      "E_pct": -0.051
+      "E_pct": -0.058
     },
     {
       "ticker": "AI",
@@ -124,14 +124,14 @@
       "p": 0.486,
       "p_stop": 0.465,
       "sigma_d_pct": 4.91,
-      "E_pct": -0.103
+      "E_pct": -0.101
     },
     {
       "ticker": "MSTR",
       "p": 0.484,
-      "p_stop": 0.464,
+      "p_stop": 0.465,
       "sigma_d_pct": 5.46,
-      "E_pct": -0.107
+      "E_pct": -0.111
     },
     {
       "ticker": "AMC",
@@ -145,28 +145,28 @@
       "p": 0.484,
       "p_stop": 0.466,
       "sigma_d_pct": 7.87,
-      "E_pct": -0.116
+      "E_pct": -0.115
     },
     {
       "ticker": "NTLA",
-      "p": 0.479,
+      "p": 0.482,
       "p_stop": 0.465,
       "sigma_d_pct": 5.26,
-      "E_pct": -0.141
+      "E_pct": -0.125
     },
     {
       "ticker": "RGTI",
       "p": 0.478,
       "p_stop": 0.465,
       "sigma_d_pct": 6.43,
-      "E_pct": -0.146
+      "E_pct": -0.145
     },
     {
-      "ticker": "QBTS",
+      "ticker": "IONQ",
       "p": 0.477,
-      "p_stop": 0.466,
-      "sigma_d_pct": 6.84,
-      "E_pct": -0.155
+      "p_stop": 0.465,
+      "sigma_d_pct": 6.19,
+      "E_pct": -0.153
     }
   ],
   "gate_long_pct": 0,
